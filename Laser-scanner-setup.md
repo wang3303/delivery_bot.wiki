@@ -1,3 +1,5 @@
+### Laser Scanner Setup
+
 We implement a Neato XV-11 sensor to provide detection to distance from obstacles in the surrounding area.
 
 *Note: This sensor has a range of 15 centimeters to 6 meters.*

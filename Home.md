@@ -1,10 +1,17 @@
-Welcome to cellphone robot project! This Wiki is part of [Project Cellphone robot](https://github.com/AGKhalil/Cellphone_Robot/wiki) and is mainly focused on a ROS package including some extended functionalities, hardware control, as well as message-passing between the android application and the ROS system resided on any linux system. In our project, we decide to use [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/), a single-board computer with considerate computation power. 
-# Structure of Package
-![img](https://github.com/wang3303/ros_cellphonerobot/blob/master/ROS.png)
-# Interaction with Android
-![img](https://github.com/wang3303/ros_cellphonerobot/blob/master/android.png)
+Welcome to cellphone robot project! This is part of [Project Cellphone robot](https://github.com/wang3303/ros_cellphonerobot)
+: a RPi-based navigation robot. In our project we decide to use Raspberry Pi 3 Model B
+, a single-board computer with considerate computation power. Read [wiki](https://github.com/wang3303/delivery_bot/wiki)
+for concrete details.
+
+Out robot is able to accomplish the following task:
+* Build an map while moving around
+* Receive goal location from android app and navigate to the goal based on the map built
+# SLAM
+![img]()
+# Navigation
+![img]()
 # Quick tutorial
-Check [Here](https://github.com/wang3303//blob/master/README.md).
+Check [Here](https://github.com/wang3303/delivery_bot).
 
 ## External Resources
 ### Hardware
@@ -26,5 +33,6 @@ Wiki
     - [Navigation](https://github.com/wang3303/delivery_bot/wiki/Navigation)
     
 ## Open Source Code Implemented In This Project
-* [nav_stack]()
-* [hector_mapping]()
+* [nav_stack](http://wiki.ros.org/navigation)
+* [hector_mapping](http://wiki.ros.org/hector_mapping)
+* [amcl](http://wiki.ros.org/amcl)
