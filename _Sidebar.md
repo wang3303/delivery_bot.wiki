@@ -5,7 +5,7 @@ Wiki
 - [Start Remote launch file](https://github.com/wang3303/delivery_bot/wiki/remote-launch)
 - Components of system
     - [Lidar Setup](https://github.com/wang3303/delivery_bot/wiki/laser-scanner-setup)
-    - [Differential Drive ROS Package](https://github.com/wang3303/delivery_bot/wiki/Diferential-drive)
+    - [Differential Drive ROS Package](https://github.com/wang3303/delivery_bot/wiki/Differential-drive)
     - [Differential Drive Arduino Package](https://github.com/wang3303/delivery_bot/wiki/ROS-arduino)
     - [SLAM](https://github.com/wang3303/delivery_bot/wiki/SLAM)
     - [Navigation](https://github.com/wang3303/delivery_bot/wiki/Navigation)

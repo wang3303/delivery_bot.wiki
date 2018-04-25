@@ -22,7 +22,7 @@ This message consists of an array of ranges and an array of intensity at specifi
 a planar laser range-finder.
 
 ### Transformation
-![tf](https://github.com/wang3303/delivery_bot/tf.png)
+![tf](https://github.com/wang3303/delivery_bot/blob/master/tf.png)
 * base_link: The coordinate frame called base_link is rigidly attached to the mobile robot base.
 * odom: It is a world-fixed frame and can drift over time, correcting error caused by dead reckoning.
 * map: The coordinate frame called map is a world fixed frame, with its Z-axis pointing upwards.
@@ -30,9 +30,13 @@ Read [Coordinate Frames for Mobile Platforms](http://wiki.ros.org/hector_slam/Tu
 
 ### Differential Drive
 In baselink coordinate, if the distance between wheels is L, then:
+
 ![equation](http://latex.codecogs.com/gif.latex?\dot{x}=\frac{v_{left}+v_{right}}{2}) 
+
 ![equation](http://latex.codecogs.com/gif.latex?\dot{y}=0) 
+
 ![equation](http://latex.codecogs.com/gif.latex?\dot{\phi}=\frac{v_{left}-v_{right}}{L}) 
+
 *Note: differential drive is not able to move sideways*
 
 
