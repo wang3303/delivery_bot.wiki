@@ -7,9 +7,9 @@ Out robot is able to accomplish the following task:
 * Build an map while moving around
 * Receive goal location from android app and navigate to the goal based on the map built
 # SLAM
-![img]()
+![img](https://github.com/wang3303/delivery_bot/blob/master/slam.png)
 # Navigation
-![img]()
+![img](https://github.com/wang3303/delivery_bot/blob/master/navigation.png)
 # Quick tutorial
 Check [Here](https://github.com/wang3303/delivery_bot).
 
